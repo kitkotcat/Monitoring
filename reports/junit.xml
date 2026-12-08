@@ -1,0 +1,18 @@
+﻿<?xml version="1.0" encoding="UTF-8"?>
+<testsuites>
+	<testsuite name="Справочник товаров" errors="0" skipped="0" tests="1" failures="0" time="0.211">
+		<testcase name="REG-01 Сохранение реквизитов товара" classname="Справочник товаров" time="0.211" StartDate="20261208230240" timestamp="2026-12-08T23:02:40" EndDate="20261208230240"/>
+	</testsuite>
+	<testsuite name="Регистрация цены" errors="0" skipped="0" tests="1" failures="0" time="0.027">
+		<testcase name="REG-02 Проведение документа и проверка регистра" classname="Регистрация цены" time="0.027" StartDate="20261208230240" timestamp="2026-12-08T23:02:40" EndDate="20261208230240"/>
+	</testsuite>
+	<testsuite name="Валидация цены" errors="0" skipped="0" tests="1" failures="0" time="0.035">
+		<testcase name="REG-03 Запрет проведения с нулевой и отрицательной ценой" classname="Валидация цены" time="0.035" StartDate="20261208230240" timestamp="2026-12-08T23:02:40" EndDate="20261208230240"/>
+	</testsuite>
+	<testsuite name="Отмена регистрации цены" errors="0" skipped="0" tests="1" failures="0" time="0.009">
+		<testcase name="REG-04 Отмена проведения удаляет движение" classname="Отмена регистрации цены" time="0.009" StartDate="20261208230240" timestamp="2026-12-08T23:02:40" EndDate="20261208230240"/>
+	</testsuite>
+	<testsuite name="Мониторинг цен" errors="0" skipped="0" tests="1" failures="0" time="7.472">
+		<testcase name="Открытие справочника товаров" classname="Мониторинг цен" time="7.472" StartDate="20261208230240" timestamp="2026-12-08T23:02:40" EndDate="20261208230247"/>
+	</testsuite>
+</testsuites>

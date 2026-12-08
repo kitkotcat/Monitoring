@@ -1,0 +1,15 @@
+﻿<?xml version="1.0" encoding="UTF-8"?>
+<testsuites>
+	<testsuite name="Справочник товаров" errors="0" skipped="0" tests="1" failures="0" time="0.318">
+		<testcase name="REG-01 Сохранение реквизитов товара" classname="Справочник товаров" time="0.318" StartDate="20261208230144" timestamp="2026-12-08T23:01:44" EndDate="20261208230144"/>
+	</testsuite>
+	<testsuite name="Регистрация цены" errors="0" skipped="0" tests="1" failures="0" time="0.059">
+		<testcase name="REG-02 Проведение документа и проверка регистра" classname="Регистрация цены" time="0.059" StartDate="20261208230144" timestamp="2026-12-08T23:01:44" EndDate="20261208230144"/>
+	</testsuite>
+	<testsuite name="Валидация цены" errors="0" skipped="0" tests="1" failures="0" time="0.037">
+		<testcase name="REG-03 Запрет проведения с нулевой и отрицательной ценой" classname="Валидация цены" time="0.037" StartDate="20261208230144" timestamp="2026-12-08T23:01:44" EndDate="20261208230144"/>
+	</testsuite>
+	<testsuite name="Отмена регистрации цены" errors="0" skipped="0" tests="1" failures="0" time="0.013">
+		<testcase name="REG-04 Отмена проведения удаляет движение" classname="Отмена регистрации цены" time="0.013" StartDate="20261208230144" timestamp="2026-12-08T23:01:44" EndDate="20261208230144"/>
+	</testsuite>
+</testsuites>
