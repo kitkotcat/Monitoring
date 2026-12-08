@@ -1,0 +1,27 @@
+﻿<?xml version="1.0" encoding="UTF-8"?>
+<ConfigDumpInfo xmlns="http://v8.1c.ru/8.3/xcf/dumpinfo" xmlns:xen="http://v8.1c.ru/8.3/xcf/enums" xmlns:xs="http://www.w3.org/2001/XMLSchema" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" format="Hierarchical" version="2.20">
+	<ConfigVersions>
+		<Metadata name="Catalog.Магазины" id="ad0d2ff9-ece7-45a1-bfc9-dfcf05ffdbfc" configVersion="7f35ec07c43adf488e286b30a774d40b00000000">
+			<Metadata name="Catalog.Магазины.Attribute.Адрес" id="4c687e31-0e50-4ad6-97bf-2cc5126e7043"/>
+		</Metadata>
+		<Metadata name="Catalog.Товары" id="b267fb1b-a6d1-4e82-b9d6-2913f7672a8c" configVersion="4f414cfafa7091458e7f0db710ea9f3600000000">
+			<Metadata name="Catalog.Товары.Attribute.Штрихкод" id="4b15978b-98aa-4e05-9f78-0a99d2b1138b"/>
+			<Metadata name="Catalog.Товары.Attribute.Активен" id="d27b67fc-8f9e-4105-a7e6-da5277b8cf7b"/>
+			<Metadata name="Catalog.Товары.Attribute.ВесГрамм" id="ef1284bb-a37d-4ab3-92bb-51cbfcee31a6"/>
+		</Metadata>
+		<Metadata name="Configuration.PriceMonitorQA" id="7ae07840-077a-4a35-a931-e7fe377be71f" configVersion="e1329528bb833244a09267625e9f31b500000000"/>
+		<Metadata name="Document.УстановкаЦен" id="c2690bab-cf9c-4212-a3a5-2cfa0b61d86e" configVersion="523265b0c7b008498f53a372432c825100000000">
+			<Metadata name="Document.УстановкаЦен.Attribute.Товар" id="3b28a806-d5aa-4ad3-9901-695bef1ec40d"/>
+			<Metadata name="Document.УстановкаЦен.Attribute.Магазин" id="b99178e1-5496-430e-b30b-d42533f809f5"/>
+			<Metadata name="Document.УстановкаЦен.Attribute.Цена" id="d60359ee-89e4-4608-bef5-fad27424a62d"/>
+		</Metadata>
+		<Metadata name="Document.УстановкаЦен.ObjectModule" id="c2690bab-cf9c-4212-a3a5-2cfa0b61d86e.0" configVersion="a7bef009a67a174bb813bc94c26dbde600000000"/>
+		<Metadata name="InformationRegister.ИсторияЦен" id="71662300-558e-4151-89f6-4561aad423b0" configVersion="cd6449804c06294cb90c1d2d1d342d1400000000">
+			<Metadata name="InformationRegister.ИсторияЦен.Dimension.Товар" id="0564defd-dcfd-4469-9727-6c56c2e07a27"/>
+			<Metadata name="InformationRegister.ИсторияЦен.Resource.Цена" id="0f2f1023-4838-48f9-8a57-c46f650b22a7"/>
+			<Metadata name="InformationRegister.ИсторияЦен.Dimension.Магазин" id="27e8a21b-8860-4f4e-9584-c4613610f19f"/>
+		</Metadata>
+		<Metadata name="Language.Русский" id="ec3fd65d-dbcb-4408-897a-941e91f3fabb" configVersion="965d7f603c69a34e81f847d6080ec22f00000000"/>
+		<Metadata name="Subsystem.МониторингЦен" id="c74670a8-98ef-42e9-a940-8b3ef9ffd800" configVersion="467e6416ed504f4990025cda4e36c48900000000"/>
+	</ConfigVersions>
+</ConfigDumpInfo>

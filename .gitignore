@@ -1,0 +1,13 @@
+.DS_Store
+*.1CL
+*.cfl
+*.lck
+1Cv8Log/
+1Cv8JobScheduler/
+1Cv8tmp*
+1Cv8snc*
+*.epf
+*.zip
+*.dt
+*.log
+.env
